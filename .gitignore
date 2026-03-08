@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# bbscan runtime
+*.bbscan-report.html
+*.bbscan-report.json
+reports/
+
+# Scan history
+.bbscan/
+
+# Secrets & credentials (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+service-account.json
+secrets.yaml
+secrets.yml
+id_rsa*
+id_ed25519*
+.htpasswd
+
+# OS
+Thumbs.db
+.DS_Store
+._*
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+
+# Logs
+*.log

@@ -1,0 +1,20 @@
+[project]
+name = "blackbox-agent"
+version = "0.2.0"
+description = "AI-powered black box security scanner - multi-LLM DAST agent"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.52.0",
+    "openai>=1.30.0",
+    "httpx>=0.28.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+    "click>=8.0.0",
+]
+
+[project.scripts]
+bbscan = "blackbox.cli:main"
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
